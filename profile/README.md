@@ -1,6 +1,13 @@
 <div align="center">
 
-<img src="https://github.com/venosa-studio/.github/blob/main/assets/banner.png?raw=true" alt="Venosa Studio" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="https://github.com/venosa-studio/.github/blob/main/assets/banner.png?raw=true">
+  <source media="(prefers-color-scheme: light)"
+          srcset="https://github.com/venosa-studio/.github/blob/main/assets/banner-dark.png?raw=true">
+  <img src="https://github.com/venosa-studio/.github/blob/main/assets/banner-dark.png?raw=true"
+       alt="Venosa Studio" width="100%" />
+</picture>
 
 <br>
 
