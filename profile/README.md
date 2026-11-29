@@ -157,13 +157,13 @@ Multi-tenant café platform: point of sale, recipes and stock, staff and shifts,
 </td>
 <td width="50%" valign="top">
 
-#### Eggspire
-![In Development](https://img.shields.io/badge/In%20Development-F6A564?style=flat-square)
+#### Tuskfire
+![Coming Soon](https://img.shields.io/badge/Coming%20Soon-F6A564?style=flat-square)
 ![Game](https://img.shields.io/badge/Game-6C63FF?style=flat-square)
 
-Ad-free mobile strategy game: hatch and raise dragons, build up your island and battle bandit islands.
+A cozy Ice Age survival game for iOS and Android: hunt mammoths, keep the fire alive and defend your camp. One-finger controls, 13 languages and cloud saves.
 
-`Godot · GDScript · Nakama`
+`Godot · GDScript · iOS · Android`
 
 </td>
 </tr>
