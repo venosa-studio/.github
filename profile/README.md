@@ -11,17 +11,20 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=We+craft+creative+digital+solutions;Software+%C2%B7+Design+%C2%B7+Digital+Marketing;Shaping+the+future+in+the+digital+world" alt="Venosa Studio" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Web+%C2%B7+Mobile+%C2%B7+Custom+Software;We+ship+products+people+actually+use;Shaping+the+future+in+the+digital+world" alt="Venosa Studio" />
 
 <br><br>
 
 [![Website](https://img.shields.io/badge/venosastudio.com-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://venosastudio.com)
 [![Contact](https://img.shields.io/badge/info@venosastudio.com-2B3445?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@venosastudio.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2B3445?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/108214176)
+[![Instagram](https://img.shields.io/badge/Instagram-2B3445?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/venosastudio)
 [![Discord](https://img.shields.io/badge/Discord-2B3445?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/MFdzWrXcHG)
 
-![Followers](https://img.shields.io/github/followers/Venosa-Studio?style=flat-square&label=Followers&color=6C63FF)
-![Profile views](https://komarev.com/ghpvc/?username=Venosa-Studio&style=flat-square&color=6C63FF&label=Profile+Views)
+![Followers](https://img.shields.io/github/followers/venosa-studio?style=flat-square&label=Followers&color=6C63FF)
+![Profile views](https://komarev.com/ghpvc/?username=venosa-studio&style=flat-square&color=6C63FF&label=Profile+Views)
 ![Since](https://img.shields.io/badge/Since-2025-6C63FF?style=flat-square)
+![Team](https://img.shields.io/badge/Team-4%20people-6C63FF?style=flat-square)
 ![Location](https://img.shields.io/badge/Kayseri,%20Turkey-2B3445?style=flat-square&logo=googlemaps&logoColor=white)
 
 </div>
@@ -30,7 +33,9 @@
 
 ## Who We Are
 
-Venosa Studio is a product-driven software studio based in Turkey. We build web platforms, mobile apps and custom business software — end to end, from planning and design to deployment and maintenance.
+Venosa Studio is a product-driven software studio based in Kayseri, Turkey. Our four-person team builds web platforms, mobile apps, desktop apps and custom business software end to end, from planning and design to deployment and maintenance.
+
+We run our own products in production on our own Kubernetes infrastructure, so the work we deliver to clients is built and operated the same way.
 
 We don't just ship code. We ship products people actually use.
 
@@ -42,42 +47,42 @@ We don't just ship code. We ship products people actually use.
 <tr>
 <td width="50%" valign="top">
 
-### Web Development
-Fast, modern, responsive web experiences built on Next.js and React — SEO-ready, accessible and production-hardened.
+### Web Applications
+Customer-facing sites, dashboards and admin panels built with React and Vite, fast, responsive and production-hardened.
 
 </td>
 <td width="50%" valign="top">
 
-### Mobile Development
-Cross-platform iOS & Android apps with React Native and Expo, from prototype to store release.
+### Mobile Apps
+Cross-platform iOS and Android apps with React Native and Expo, from prototype to store release.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### Custom Software
-CRMs, POS systems, admin panels and internal tools tailored to how a business actually operates.
+### Custom Business Software
+ERP, CRM, B2B portals, POS systems and internal tools shaped around how a business actually operates.
 
 </td>
 <td width="50%" valign="top">
 
-### Packages & Libraries
-Reusable, open-source tools we extract from real projects and give back to the community.
+### Desktop Apps
+Cross-platform desktop apps with Electron and native apps in Swift and C#.
 
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+### AI & Automation
+AI assistants, chat and Telegram/Discord bots, data scraping and workflow automation that remove repetitive work.
+
+</td>
 <td width="50%" valign="top">
 
 ### DevOps & Infrastructure
-Containerized deployments, Kubernetes orchestration, CI/CD pipelines and monitoring that stays out of your way.
-
-</td>
-<td width="50%" valign="top">
-
-### Design & Digital Marketing
-Brand identity, UI/UX, motion graphics and content — the layer that makes the product land.
+Containerized deployments, Kubernetes, CI/CD pipelines and OpenTelemetry-based monitoring.
 
 </td>
 </tr>
@@ -93,48 +98,88 @@ Most of our work lives in private repositories. These are the products we build 
 <tr>
 <td width="50%" valign="top">
 
-#### Vendevu
-![B2C](https://img.shields.io/badge/B2C-6C63FF?style=flat-square)
+#### [Vendevu](https://vendevu.com)
 ![Live](https://img.shields.io/badge/Live-81C784?style=flat-square)
+![B2C](https://img.shields.io/badge/B2C-6C63FF?style=flat-square)
 
-Smart appointment and booking platform that lets businesses manage their scheduling end to end.
+Smart appointment and booking platform that lets businesses run their scheduling end to end.
 
-`React Native · Next.js · Node.js`
+`React · React Native · Express · MongoDB · Redis`
 
 </td>
 <td width="50%" valign="top">
 
-#### Kube10
-![DevOps](https://img.shields.io/badge/DevOps-6C63FF?style=flat-square)
+#### [Yurt Pusula](https://yurtpusula.com)
 ![Live](https://img.shields.io/badge/Live-81C784?style=flat-square)
+![SaaS](https://img.shields.io/badge/SaaS-6C63FF?style=flat-square)
 
-A graphical interface for Kubernetes — cluster management and monitoring without living in the terminal.
+Dormitory and apart-hotel management: residents, rooms, payments and day-to-day operations in one place.
 
-`Electron · TypeScript · Kubernetes API`
+`React · React Native · Express · MongoDB`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### Yurtpusula
-![SaaS](https://img.shields.io/badge/SaaS-6C63FF?style=flat-square)
-![Live](https://img.shields.io/badge/Live-81C784?style=flat-square)
+#### [Kube10](https://kube10.com)
+![Free](https://img.shields.io/badge/Free-81C784?style=flat-square)
+![DevOps](https://img.shields.io/badge/DevOps-6C63FF?style=flat-square)
 
-Digital dormitory management platform — residents, rooms, payments and day-to-day operations in one place.
+A desktop GUI for Kubernetes: cluster management and monitoring without living in the terminal.
 
-`Next.js · Node.js · MongoDB`
+`Electron · React · Fastify · Kubernetes API`
 
 </td>
 <td width="50%" valign="top">
 
+#### [Lumiven](https://lumiven.space)
+![Free](https://img.shields.io/badge/Free-81C784?style=flat-square)
+![Desktop](https://img.shields.io/badge/Desktop-6C63FF?style=flat-square)
+
+A Dynamic Island-style notch for macOS and Windows.
+
+`Swift · C# · WPF`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### Cupetto
+![In Development](https://img.shields.io/badge/In%20Development-F6A564?style=flat-square)
+![SaaS](https://img.shields.io/badge/SaaS-6C63FF?style=flat-square)
+
+Multi-tenant café platform: point of sale, recipes and stock, staff and shifts, cash closing and a customer app with balance, loyalty stars and QR payment.
+
+`React · Electron · React Native · Hono · MongoDB`
+
+</td>
+<td width="50%" valign="top">
+
+#### Eggspire
+![In Development](https://img.shields.io/badge/In%20Development-F6A564?style=flat-square)
+![Game](https://img.shields.io/badge/Game-6C63FF?style=flat-square)
+
+Ad-free mobile strategy game: hatch and raise dragons, build up your island and battle bandit islands.
+
+`Godot · GDScript · Nakama`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 #### Dijicap
+![In Development](https://img.shields.io/badge/In%20Development-F6A564?style=flat-square)
 ![FinTech](https://img.shields.io/badge/FinTech-6C63FF?style=flat-square)
-![Coming Soon](https://img.shields.io/badge/Coming%20Soon-F6A564?style=flat-square)
 
-A digital ecosystem for financial advisors and accountants. Launching soon.
+All-in-one platform for accountants and taxpayers.
 
-`Next.js · NestJS · PostgreSQL`
+`React · React Native · Express · MongoDB`
+
+</td>
+<td width="50%" valign="top">
 
 </td>
 </tr>
@@ -146,22 +191,22 @@ A digital ecosystem for financial advisors and accountants. Launching soon.
 <tr>
 <td width="50%" valign="top">
 
-#### Tash Coffee
+#### Kleemann Türkiye
 ![Delivered](https://img.shields.io/badge/Delivered-81C784?style=flat-square)
 
-Full coffee-shop system: POS, staff management and a mobile ordering app. Planning, design, frontend and backend delivered by a three-person team.
+Internal ERP and B2B portal for the elevator manufacturer: service and maintenance operations, quotes with automated reminders, and role-based access for every team.
 
-`React Native · Node.js · MongoDB`
+`React · Express · MongoDB`
 
 </td>
 <td width="50%" valign="top">
 
-#### Kurtaş
+#### Tash Coffee
 ![Delivered](https://img.shields.io/badge/Delivered-81C784?style=flat-square)
 
-Custom CRM built for a CNC manufacturing company, covering the full sales pipeline and customer operations.
+Full coffee-shop system: POS, staff management, management and customer panels, and a mobile ordering app.
 
-`Next.js · Express · MongoDB`
+`React · Electron · React Native · Express · MongoDB`
 
 </td>
 </tr>
@@ -177,24 +222,26 @@ Custom CRM built for a CNC manufacturing company, covering the full sales pipeli
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 </details>
 
 <details open>
-<summary><b>Frontend & Mobile</b></summary>
+<summary><b>Frontend, Mobile & Desktop</b></summary>
 <br>
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
 ![Electron](https://img.shields.io/badge/Electron-191970?style=flat-square&logo=electron&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=flat-square&logo=redux&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 
 </details>
 
@@ -204,10 +251,10 @@ Custom CRM built for a CNC manufacturing company, covering the full sales pipeli
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white)
 ![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
 ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-DC382D?style=flat-square&logoColor=white)
 
 </details>
 
@@ -216,10 +263,8 @@ Custom CRM built for a CNC manufacturing company, covering the full sales pipeli
 <br>
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 
 </details>
 
@@ -229,12 +274,12 @@ Custom CRM built for a CNC manufacturing company, covering the full sales pipeli
 
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white)
+![Nix](https://img.shields.io/badge/Nix-5277C3?style=flat-square&logo=nixos&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
 </details>
 
@@ -256,11 +301,10 @@ Custom CRM built for a CNC manufacturing company, covering the full sales pipeli
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
 ![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white)
-![CapCut](https://img.shields.io/badge/CapCut-000000?style=flat-square&logo=capcut&logoColor=white)
+![Remotion](https://img.shields.io/badge/Remotion-0B84F3?style=flat-square&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 </details>
 
@@ -271,31 +315,20 @@ Custom CRM built for a CNC manufacturing company, covering the full sales pipeli
 | | |
 |---|---|
 | **01 · Discovery** | We start with the problem, not the tech. Scope, constraints and success metrics get written down before a single line of code. |
-| **02 · Design** | Wireframes, UI and user flows — reviewed with you, iterated until it feels right. |
-| **03 · Build** | Weekly increments, visible progress, no black boxes. You see the product grow. |
-| **04 · Ship & Support** | Deployment, monitoring, and maintenance. We stay after launch. |
+| **02 · Design** | Wireframes, UI and user flows, reviewed with you and iterated until it feels right. |
+| **03 · Build** | Small increments, visible progress, no black boxes. You see the product grow. |
+| **04 · Ship & Support** | Deployment, monitoring and maintenance. We stay after launch. |
 
 ---
 
-## Open Source
+## Free Downloads
 
-All of our public packages are **free to use** and MIT-licensed. Browse the repositories below, open an issue, or send a pull request — contributions are genuinely welcome.
-
-<div align="center">
-
-[![Repos](https://img.shields.io/badge/Explore%20Our%20Repositories-6C63FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/orgs/Venosa-Studio/repositories)
-
-</div>
-
----
-
-## Join Us
-
-We're always looking for developers and designers who care about the details. All applications go through our website.
+Kube10 and Lumiven are free to download. Installers and release notes are published in their release repositories.
 
 <div align="center">
 
-[![Careers](https://img.shields.io/badge/See%20Open%20Positions-2B3445?style=for-the-badge&logo=readthedocs&logoColor=white)](https://venosastudio.com)
+[![Kube10](https://img.shields.io/badge/Kube10%20Releases-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://github.com/venosa-studio/kube10-releases/releases)
+[![Lumiven](https://img.shields.io/badge/Lumiven%20Releases-6C63FF?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/venosa-studio/lumiven-releases/releases)
 
 </div>
 
@@ -305,11 +338,11 @@ We're always looking for developers and designers who care about the details. Al
 
 <div align="center">
 
-<a href="mailto:info@venosastudio.com"><img src="https://github.com/Venosa-Studio/Venosa-Studio/blob/main/assets/mail.png?raw=true" width="64px" alt="Mail" /></a>
+<a href="mailto:info@venosastudio.com"><img src="https://github.com/venosa-studio/.github/blob/main/assets/mail.png?raw=true" width="64px" alt="Mail" /></a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://venosastudio.com"><img src="https://github.com/Venosa-Studio/Venosa-Studio/blob/main/assets/website.png?raw=true" width="64px" alt="Website" /></a>
+<a href="https://venosastudio.com"><img src="https://github.com/venosa-studio/.github/blob/main/assets/website.png?raw=true" width="64px" alt="Website" /></a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://discord.gg/MFdzWrXcHG"><img src="https://github.com/Venosa-Studio/Venosa-Studio/blob/main/assets/discord.png?raw=true" width="64px" alt="Discord" /></a>
+<a href="https://discord.gg/MFdzWrXcHG"><img src="https://github.com/venosa-studio/.github/blob/main/assets/discord.png?raw=true" width="64px" alt="Discord" /></a>
 
 <br><br>
 
@@ -317,6 +350,6 @@ We're always looking for developers and designers who care about the details. Al
 
 <br>
 
-<sub>© Venosa Studio — Shaping the future in the digital world.</sub>
+<sub>© Venosa Studio · Shaping the future in the digital world.</sub>
 
 </div>
