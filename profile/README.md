@@ -22,6 +22,7 @@ Alongside client work we build and run our own products. We go through every ste
   <a href="https://cupetto.com"><img src="https://raw.githubusercontent.com/venosa-studio/.github/main/assets/product-cupetto.webp" width="50%" alt="Cupetto, café management system: sales panel and the ordering screen on a phone"></a><a href="https://vendevu.com"><img src="https://raw.githubusercontent.com/venosa-studio/.github/main/assets/product-vendevu.webp" width="50%" alt="Vendevu, appointment and customer management: website and mobile app"></a>
   <a href="https://yurtpusula.com"><img src="https://raw.githubusercontent.com/venosa-studio/.github/main/assets/product-yurt-pusula.webp" width="50%" alt="Yurt Pusula, dormitory management: website and the student panel on a phone"></a><a href="https://kube10.com"><img src="https://raw.githubusercontent.com/venosa-studio/.github/main/assets/product-kube10.webp" width="50%" alt="Kube10, a clear view of Kubernetes: desktop overview and the node list on a phone"></a>
   <a href="https://lumiven.space"><img src="https://raw.githubusercontent.com/venosa-studio/.github/main/assets/product-lumiven.webp" width="50%" alt="Lumiven, a living notch for your desktop: system, music and focus cards"></a><a href="https://venosastudio.com/en/tuskfire"><img src="https://raw.githubusercontent.com/venosa-studio/.github/main/assets/product-tuskfire.webp" width="50%" alt="Tuskfire, Ice Age survival game: hunters around the campfire"></a>
+  <img src="https://raw.githubusercontent.com/venosa-studio/.github/main/assets/product-car3.webp" width="100%" alt="car3, hedgehog racing game: three race cars crash on the track while sparks and parts fly">
 </p>
 
 - **Cupetto**: one system for cafés, with a till, QR ordering at the table, stock, shifts and a loyalty app in the customer’s pocket.<br>[cupetto.com](https://cupetto.com) · [App Store](https://apps.apple.com/tr/app/cupetto/id6852796299)
@@ -30,6 +31,7 @@ Alongside client work we build and run our own products. We go through every ste
 - **Kube10**: a fast, simple desktop and mobile app for your Kubernetes clusters. Free, no account needed.<br>[kube10.com](https://kube10.com) · [Desktop](https://github.com/venosa-studio/kube10-releases/releases/latest) · [App Store](https://apps.apple.com/app/kube10/id6804849405)
 - **Lumiven**: a smart notch with glowing eyes for Mac and Windows, with music, notifications, a focus timer, screenshots and screen recording. Free.<br>[lumiven.space](https://lumiven.space) · [Download](https://github.com/venosa-studio/lumiven-releases/releases)
 - **Tuskfire**: hunt mammoths, keep the campfire burning and defend your tribe from the herds, alone or online with up to 4 players.<br>[Game page](https://venosastudio.com/en/tuskfire) · [App Store](https://apps.apple.com/app/tuskfire/id6839767149)
+- **car3**: hedgehogs in race cars, with nitro, flying spikes and crashes on snow, meadow, forest and desert tracks. Race your friends, phone against computer.
 
 ## Client work
 
